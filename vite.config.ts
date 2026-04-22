@@ -135,5 +135,8 @@ function anthropicProxyPlugin(): Plugin {
 }
 
 export default defineConfig({
+  optimizeDeps: {
+    include: ['@open-editor/client'],
+  },
   plugins: [react(), openEditor(), anthropicProxyPlugin()],
 })
