@@ -1,0 +1,29 @@
+{
+  "name": "nodejs-anthropic-sdk-chat-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.1.1",
+    "@anthropic-ai/sdk": "^0.40.0",
+    "antd": "^5.24.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@open-editor/client": "file:/Users/peng.li/workspace/open-editor/local-packs/open-editor-client-1.0.0-beta.3.tgz",
+    "@open-editor/server": "file:/Users/peng.li/workspace/open-editor/local-packs/open-editor-server-1.0.0-beta.3.tgz",
+    "@open-editor/shared": "file:/Users/peng.li/workspace/open-editor/local-packs/open-editor-shared-1.0.0-beta.3.tgz",
+    "@open-editor/vite": "file:/Users/peng.li/workspace/open-editor/local-packs/open-editor-vite-1.0.0-beta.3.tgz",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "~5.7.0",
+    "vite": "^6.0.0"
+  }
+}
