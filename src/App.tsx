@@ -188,13 +188,14 @@ function App() {
             style={{ marginBottom: -4 }}
           >
             <Form.Item
-              label="Base URL"
               name="baseUrl"
               rules={[{ required: true }]}
-              extra="填第三方 Anthropic 兼容服务根地址。前端先打本地 /api，再由本地代理转发。"
               style={{ marginBottom: 12 }}
             >
-              <Input placeholder="https://api.minimaxi.com/anthropic" />
+              <Input
+                addonBefore="Base URL"
+                placeholder="https://api.minimaxi.com/anthropic"
+              />
             </Form.Item>
             <Form.Item
               label="API Key"
